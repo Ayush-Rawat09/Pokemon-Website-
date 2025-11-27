@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POKEMON WEBSITE</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script> 
+</head>
+<body>
+    <!-- Pokémon Trainer Registration Form -->
+    <h2>Become a Pokémon Trainer</h2>
+    <p>Sign up to start your journey as a Pokémon Trainer!</p>
+    <form action="thankyou.html" method="post" class="trainer-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Enter your name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="Enter your email">
+
+        <label for="region">Region:</label>
+        <select id="region" name="region">
+            <option value="kanto">Kanto</option>
+            <option value="johto">Johto</option>
+            <option value="hoenn">Hoenn</option>
+            <option value="sinnoh">Sinnoh</option>
+            <option value="unova">Unova</option>
+            <option value="kalos">Kalos</option>
+            <option value="alola">Alola</option>
+            <option value="galar">Galar</option>
+        </select>
+
+        <label for="starter">Choose Your Starter Pokémon:</label>
+<select id="starter" name="starter">
+    <!-- Kanto Region -->
+    <optgroup label="Kanto Region">
+        <option value="bulbasaur">Bulbasaur</option>
+        <option value="charmander">Charmander</option>
+        <option value="squirtle">Squirtle</option>
+    </optgroup>
+
+    <!-- Johto Region -->
+    <optgroup label="Johto Region">
+        <option value="chikorita">Chikorita</option>
+        <option value="cyndaquil">Cyndaquil</option>
+        <option value="totodile">Totodile</option>
+    </optgroup>
+
+    <!-- Hoenn Region -->
+    <optgroup label="Hoenn Region">
+        <option value="treecko">Treecko</option>
+        <option value="torchic">Torchic</option>
+        <option value="mudkip">Mudkip</option>
+    </optgroup>
+
+    <!-- Sinnoh Region -->
+    <optgroup label="Sinnoh Region">
+        <option value="turtwig">Turtwig</option>
+        <option value="chimchar">Chimchar</option>
+        <option value="piplup">Piplup</option>
+    </optgroup>
+
+    <!-- Unova Region -->
+    <optgroup label="Unova Region">
+        <option value="snivy">Snivy</option>
+        <option value="tepig">Tepig</option>
+        <option value="oshawott">Oshawott</option>
+    </optgroup>
+
+    <!-- Kalos Region -->
+    <optgroup label="Kalos Region">
+        <option value="chespin">Chespin</option>
+        <option value="fennekin">Fennekin</option>
+        <option value="froakie">Froakie</option>
+    </optgroup>
+
+    <!-- Alola Region -->
+    <optgroup label="Alola Region">
+        <option value="rowlet">Rowlet</option>
+        <option value="litten">Litten</option>
+        <option value="popplio">Popplio</option>
+    </optgroup>
+
+    <!-- Galar Region -->
+    <optgroup label="Galar Region">
+        <option value="grookey">Grookey</option>
+        <option value="scorbunny">Scorbunny</option>
+        <option value="sobble">Sobble</option>
+    </optgroup>
+</select>
+
+
+
+        <label for="message">Tell us why you want to be a Pokémon Trainer:</label>
+        <textarea id="message" name="message" rows="4" placeholder="Share your motivation..."></textarea>
+
+        <button type="submit">Register Now</button>
+    </form>
+</section>
+</body>
+</html>
